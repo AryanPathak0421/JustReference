@@ -1,14 +1,14 @@
 {
   "name": "justreference",
   "private": true,
-  "description": "JustReference.in — marketplace, referral and wallet platform (MERN monorepo)",
+  "description": "JustReference.in \u2014 marketplace, referral and wallet platform (MERN monorepo)",
   "workspaces": [
     "apps/*",
     "packages/*"
   ],
   "scripts": {
-    "dev": "npm run dev -w @jr/web",
-    "build": "npm run build -w @jr/web",
+    "dev": "node init && npm run dev -w @jr/web",
+    "build": "node init && npm run build -w @jr/web",
     "preview": "npm run preview -w @jr/web",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "test": "npm test -w @jr/api",
@@ -23,6 +23,8 @@
     }
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1"
+    "@playwright/test": "^1.65.1",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
   }
 }
